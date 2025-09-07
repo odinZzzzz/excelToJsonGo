@@ -1,0 +1,1 @@
+[{"id":1,"name":"福利月卡","activation_item":3043,"charge_id":90015,"day":30,"reward_1":"3015_300","reward_2":"3015_100|3011_1|3001_1000","offline_gain_add":30,"offline_maxtime_add":2,"tower_death_num":2,"abyss_num":2},{"id":2,"name":"特权月卡","activation_item":3042,"charge_id":90016,"day":30,"fatigue_max_add":50,"unlimited_idle_time":1,"skip_ad":1,"is_auto_battle":1}]

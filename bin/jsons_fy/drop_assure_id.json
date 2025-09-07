@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "assure_id": 101,
+    "num": 0,
+    "rate": 0
+  },
+  {
+    "id": 2,
+    "assure_id": 101,
+    "num": 10,
+    "rate": 0
+  },
+  {
+    "id": 3,
+    "assure_id": 101,
+    "num": 20,
+    "rate": 0
+  },
+  {
+    "id": 4,
+    "assure_id": 101,
+    "num": 30,
+    "rate": 0
+  },
+  {
+    "id": 5,
+    "assure_id": 101,
+    "num": 40,
+    "rate": 0
+  },
+  {
+    "id": 6,
+    "assure_id": 101,
+    "num": 50,
+    "rate": 0.001
+  },
+  {
+    "id": 7,
+    "assure_id": 101,
+    "num": 60,
+    "rate": 0.002
+  },
+  {
+    "id": 8,
+    "assure_id": 101,
+    "num": 70,
+    "rate": 0.005
+  },
+  {
+    "id": 9,
+    "assure_id": 101,
+    "num": 80,
+    "rate": 0.01
+  },
+  {
+    "id": 10,
+    "assure_id": 101,
+    "num": 90,
+    "rate": 0.01
+  },
+  {
+    "id": 11,
+    "assure_id": 101,
+    "num": 100,
+    "rate": 1
+  },
+  {
+    "id": 12,
+    "assure_id": 102,
+    "num": 0,
+    "rate": 0
+  },
+  {
+    "id": 13,
+    "assure_id": 102,
+    "num": 40,
+    "rate": 0.2
+  },
+  {
+    "id": 14,
+    "assure_id": 102,
+    "num": 200,
+    "rate": 1
+  },
+  {
+    "id": 15,
+    "assure_id": 103,
+    "num": 0,
+    "rate": 0
+  },
+  {
+    "id": 16,
+    "assure_id": 103,
+    "num": 10,
+    "rate": 1
+  },
+  {
+    "id": 17,
+    "assure_id": 104,
+    "num": 0,
+    "rate": 0
+  },
+  {
+    "id": 18,
+    "assure_id": 104,
+    "num": 20,
+    "rate": 0
+  },
+  {
+    "id": 19,
+    "assure_id": 104,
+    "num": 40,
+    "rate": 0
+  },
+  {
+    "id": 20,
+    "assure_id": 104,
+    "num": 60,
+    "rate": 0
+  },
+  {
+    "id": 21,
+    "assure_id": 104,
+    "num": 80,
+    "rate": 0
+  },
+  {
+    "id": 22,
+    "assure_id": 104,
+    "num": 100,
+    "rate": 0.001
+  },
+  {
+    "id": 23,
+    "assure_id": 104,
+    "num": 120,
+    "rate": 0.001
+  },
+  {
+    "id": 24,
+    "assure_id": 104,
+    "num": 140,
+    "rate": 0.005
+  },
+  {
+    "id": 25,
+    "assure_id": 104,
+    "num": 160,
+    "rate": 0.005
+  },
+  {
+    "id": 26,
+    "assure_id": 104,
+    "num": 180,
+    "rate": 0.1
+  },
+  {
+    "id": 27,
+    "assure_id": 104,
+    "num": 200,
+    "rate": 1
+  }
+]

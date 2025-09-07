@@ -1,0 +1,1 @@
+[{"id":2001,"name":"剑士","prefab_path":"clothing_2001_11","spine_init":"wq_0000"},{"id":2002,"name":"枪手","prefab_path":"XYX_shenqiangshou","spine_init":"wq_1000","condition":"3001_1000"},{"id":2003,"name":"法师","prefab_path":"XYX_mofashi","spine_init":"wq_2001","condition":"3001_5000"}]

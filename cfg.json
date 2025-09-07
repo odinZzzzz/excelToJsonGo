@@ -1,0 +1,20 @@
+{
+    "sourcePath": "./tables",
+    "binPath": "./bin/",
+    "source_path": "./tables/**/*.xlsx",
+    "bin_path": "./bin/",
+    "paths": [
+        "out/"
+    ],
+    "paths2": [
+        "../../5、前端/u3d/DNFmini/Assets/GAssets/Launch/Res/Json/",
+        "../../5、前端/h5/DNFMiniLaya/laya/assets/res_cdn/json/",
+        "../../5、前端/h5/DNFMiniLaya/bin/res_cdn/json/",
+        "../../4、服务端/branch/admin_web/config/",
+        "../../../4、服务端/branch/admin_web/config/",
+        "../../../5、前端/h5/DNFMiniLaya/laya/assets/res_cdn/json/",
+        "D:/proj/server/admin_web/config/",
+        "out2/"
+        
+    ]
+}

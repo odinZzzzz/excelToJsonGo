@@ -1,0 +1,1 @@
+[{"id":1001,"type":13,"refresh":7,"is_show":1,"sort":16,"name":"巅峰赛","icon":"UI_phb_tab_text_ dfpm_01","icon_2":"UI_phb_tab_text_ dfpm_02","explain":"巅峰赛排名根据获取星数进行排名，榜单刷新时间存在延迟，排名统计哉止时间为赛季结束\n赛季排行奖励将按榜单名次通过邮件发放（新服首周无奖励）","hero_id":0,"show_text":"星数：{value}","refresh_text":"每周一5:00刷新"}]
